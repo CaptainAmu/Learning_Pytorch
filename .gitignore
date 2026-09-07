@@ -1,0 +1,39 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.conda/
+.venv/
+venv/
+env/
+
+# Caches and tools
+.cache/
+.cursor-server/
+.vscode-server/
+.codeium/
+.ipynb_checkpoints/
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# Experiment data and generated files
+checkpoints/
+outputs/
+results/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# OS files
+.DS_Store
